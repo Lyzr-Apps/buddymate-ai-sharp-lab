@@ -1,0 +1,58 @@
+{
+  "workflow_name": "BuddyMate AI Study Planner",
+  "created_at": "2026-02-07T00:00:00.000Z",
+  "agents": [
+    {
+      "agent_id": "69870ef7fb6f42d9b6b7cbc1",
+      "name": "Subject Intelligence Agent",
+      "type": "sub-agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.4,
+      "description": "Analyzes subject prerequisites, identifies topic dependencies, detects foundational gaps, and determines optimal learning sequences"
+    },
+    {
+      "agent_id": "69870f0dfab98c022744c8aa",
+      "name": "Cognitive Load Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "description": "Calculates mental effort distribution across subjects and categorizes topics by cognitive load for optimal time slot mapping"
+    },
+    {
+      "agent_id": "69870f2498f17ca88f234315",
+      "name": "Schedule Planning Agent",
+      "type": "sub-agent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "description": "Generates detailed day-by-day and week-by-week study schedules with cognitive load distribution and buffer time"
+    },
+    {
+      "agent_id": "69870f4098f17ca88f234318",
+      "name": "Study Plan Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "description": "Orchestrates the study planning workflow by routing student data to specialized sub-agents and producing unified study plans",
+      "managed_agents": [
+        "69870ef7fb6f42d9b6b7cbc1",
+        "69870f0dfab98c022744c8aa",
+        "69870f2498f17ca88f234315"
+      ]
+    },
+    {
+      "agent_id": "69870f5a98f17ca88f234319",
+      "name": "Motivation & Adaptation Agent",
+      "type": "independent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.6,
+      "description": "Provides motivational insights, progress analysis, and schedule rebalancing suggestions based on student updates"
+    }
+  ],
+  "workflow_pattern": "manager-subagent",
+  "total_agents": 5
+}

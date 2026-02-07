@@ -1,0 +1,31 @@
+{
+  "cognitiveLoadDistribution": [
+    {
+      "subject": "Data Structures",
+      "loadLevel": "high",
+      "mentalEffortScore": 85,
+      "recommendedTimeSlot": "night",
+      "justification": "Low confidence (2/5) and challenging weak areas (Trees/Graphs) require high focus"
+    },
+    {
+      "subject": "Operating Systems",
+      "loadLevel": "medium",
+      "mentalEffortScore": 60,
+      "recommendedTimeSlot": "evening",
+      "justification": "Moderate confidence (3/5) with specific weak area in Memory Management"
+    },
+    {
+      "subject": "Database Management",
+      "loadLevel": "low",
+      "mentalEffortScore": 35,
+      "recommendedTimeSlot": "afternoon",
+      "justification": "High confidence (4/5) with only minor gap in Normalization"
+    }
+  ],
+  "timeAllocation": {
+    "dataStructures": "40%",
+    "operatingSystems": "30%",
+    "databaseManagement": "30%"
+  },
+  "studyLoadBalance": "Distribute high-load topics across peak focus hours (night slots) with buffer time for review"
+}

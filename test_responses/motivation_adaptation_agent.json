@@ -1,0 +1,39 @@
+{
+  "motivationalMessage": "Great progress on Data Structures! Moving from confidence level 2 to 3 shows your hard work is paying off. Keep this momentum going!",
+  "progressAnalysis": {
+    "improvement": "Trees module completion boosted overall DS understanding",
+    "confidenceGrowth": "+50% in Data Structures",
+    "strengthsIdentified": ["Problem-solving in Trees", "Consistent study habits"],
+    "areasToWatch": ["Maintain focus on Graphs", "Don't neglect OS preparation"]
+  },
+  "scheduleAdjustments": {
+    "recommended": true,
+    "changes": [
+      {
+        "subject": "Data Structures",
+        "oldAllocation": "40%",
+        "newAllocation": "35%",
+        "reason": "Improved confidence allows reduced time allocation"
+      },
+      {
+        "subject": "Operating Systems",
+        "oldAllocation": "30%",
+        "newAllocation": "35%",
+        "reason": "Increase focus on OS to balance preparation across subjects"
+      },
+      {
+        "subject": "Database Management",
+        "oldAllocation": "30%",
+        "newAllocation": "30%",
+        "reason": "Maintain current level - performing well"
+      }
+    ]
+  },
+  "actionableNextSteps": [
+    "Continue to Graphs module with same intensity - you're building momentum",
+    "Dedicate Tuesday & Thursday slots to Operating Systems Memory Management",
+    "Practice mixed problems combining Trees and Arrays to reinforce learning",
+    "Set a mini-goal: Complete Graphs by end of Week 2"
+  ],
+  "encouragement": "You've proven you can master challenging topics. The confidence boost in Trees shows your study strategy is working. Stay consistent and you'll see similar growth in other areas!"
+}

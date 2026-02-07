@@ -1,0 +1,50 @@
+{
+  "studentProfile": {
+    "name": "Rahul",
+    "branch": "CSE",
+    "year": 2
+  },
+  "studyHealthScore": 72,
+  "cognitiveLoadStatus": "Balanced",
+  "focusRecommendation": "Prioritize Data Structures - Trees & Graphs in night slots",
+  "subjectBreakdown": [
+    {
+      "subject": "Data Structures",
+      "allocation": "40%",
+      "hoursPerWeek": 10.8,
+      "justification": "Low confidence and critical foundational gaps require intensive focus",
+      "progressStatus": "needs-attention"
+    },
+    {
+      "subject": "Operating Systems",
+      "allocation": "30%",
+      "hoursPerWeek": 8.1,
+      "justification": "Moderate confidence with targeted improvement in Memory Management",
+      "progressStatus": "on-track"
+    },
+    {
+      "subject": "Database Management",
+      "allocation": "30%",
+      "hoursPerWeek": 8.1,
+      "justification": "High confidence, minimal gaps, maintenance learning required",
+      "progressStatus": "ahead"
+    }
+  ],
+  "unifiedSchedule": {
+    "weeklyPattern": "Monday-Friday: 3hrs/day (8-11 PM), Saturday-Sunday: 6hrs/day (2-5 PM, 8-11 PM)",
+    "totalWeeklyHours": 27,
+    "currentWeekFocus": "Data Structures - Trees, Operating Systems - Memory Management"
+  },
+  "aiInsights": [
+    "Complete Trees module before starting Graphs to build prerequisite understanding",
+    "Schedule high-focus Data Structures topics during night slots (8-11 PM) when you're most alert",
+    "Use weekend morning sessions for review and practice problems",
+    "Database Management is your strength - maintain with consistent review sessions"
+  ],
+  "nextSteps": [
+    "Start with Binary Trees and Traversals (Monday 8-11 PM)",
+    "Review Arrays and Linked Lists concepts before Trees session",
+    "Practice 5 Tree problems after completing theory",
+    "Update confidence levels after completing Trees module"
+  ]
+}

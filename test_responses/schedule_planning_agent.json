@@ -1,0 +1,133 @@
+{
+  "weeklySchedule": [
+    {
+      "week": 1,
+      "days": [
+        {
+          "day": "Monday",
+          "sessions": [
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Data Structures",
+              "topic": "Trees - Binary Trees & Traversals",
+              "duration": "3 hours",
+              "cognitiveLoad": "high"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday",
+          "sessions": [
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Operating Systems",
+              "topic": "Memory Management - Paging",
+              "duration": "3 hours",
+              "cognitiveLoad": "medium"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "sessions": [
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Data Structures",
+              "topic": "Trees - BST & AVL Trees",
+              "duration": "3 hours",
+              "cognitiveLoad": "high"
+            }
+          ]
+        },
+        {
+          "day": "Thursday",
+          "sessions": [
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Database Management",
+              "topic": "Normalization - 1NF, 2NF, 3NF",
+              "duration": "3 hours",
+              "cognitiveLoad": "low"
+            }
+          ]
+        },
+        {
+          "day": "Friday",
+          "sessions": [
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Data Structures",
+              "topic": "Graphs - Representations & BFS",
+              "duration": "3 hours",
+              "cognitiveLoad": "high"
+            }
+          ]
+        },
+        {
+          "day": "Saturday",
+          "sessions": [
+            {
+              "time": "2:00 PM - 5:00 PM",
+              "subject": "Data Structures",
+              "topic": "Graphs - DFS & Applications",
+              "duration": "3 hours",
+              "cognitiveLoad": "high"
+            },
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Operating Systems",
+              "topic": "Memory Management - Segmentation",
+              "duration": "3 hours",
+              "cognitiveLoad": "medium"
+            }
+          ]
+        },
+        {
+          "day": "Sunday",
+          "sessions": [
+            {
+              "time": "2:00 PM - 5:00 PM",
+              "subject": "Data Structures",
+              "topic": "Review & Practice Problems",
+              "duration": "3 hours",
+              "cognitiveLoad": "medium"
+            },
+            {
+              "time": "8:00 PM - 11:00 PM",
+              "subject": "Database Management",
+              "topic": "Normalization Practice & Review",
+              "duration": "3 hours",
+              "cognitiveLoad": "low"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dailyBreakdown": {
+    "totalWeeklyHours": 27,
+    "weekdayHours": 15,
+    "weekendHours": 12,
+    "bufferTime": "2 hours per week for spillovers"
+  },
+  "upcomingDeadlines": [
+    {
+      "subject": "Data Structures",
+      "targetDate": "2026-03-15",
+      "daysRemaining": 36,
+      "status": "on-track"
+    },
+    {
+      "subject": "Operating Systems",
+      "targetDate": "2026-03-20",
+      "daysRemaining": 41,
+      "status": "on-track"
+    },
+    {
+      "subject": "Database Management",
+      "targetDate": "2026-03-25",
+      "daysRemaining": 46,
+      "status": "ahead"
+    }
+  ]
+}

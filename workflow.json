@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Student Study Data",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "study_plan_coordinator",
+      "type": "Agent",
+      "label": "Study Plan Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "69870f4098f17ca88f234318"
+    },
+    {
+      "id": "subject_intelligence_agent",
+      "type": "Agent",
+      "label": "Subject Intelligence Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69870ef7fb6f42d9b6b7cbc1"
+    },
+    {
+      "id": "cognitive_load_agent",
+      "type": "Agent",
+      "label": "Cognitive Load Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69870f0dfab98c022744c8aa"
+    },
+    {
+      "id": "schedule_planning_agent",
+      "type": "Agent",
+      "label": "Schedule Planning Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69870f2498f17ca88f234315"
+    },
+    {
+      "id": "motivation_adaptation_agent",
+      "type": "Agent",
+      "label": "Motivation & Adaptation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69870f5a98f17ca88f234319"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Study Plan Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "study_plan_coordinator"
+    },
+    {
+      "source": "study_plan_coordinator",
+      "target": "subject_intelligence_agent"
+    },
+    {
+      "source": "study_plan_coordinator",
+      "target": "cognitive_load_agent"
+    },
+    {
+      "source": "study_plan_coordinator",
+      "target": "schedule_planning_agent"
+    },
+    {
+      "source": "subject_intelligence_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "cognitive_load_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "schedule_planning_agent",
+      "target": "output_node"
+    },
+    {
+      "source": "input_node",
+      "target": "motivation_adaptation_agent"
+    },
+    {
+      "source": "motivation_adaptation_agent",
+      "target": "output_node"
+    }
+  ]
+}

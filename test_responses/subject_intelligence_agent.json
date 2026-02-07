@@ -1,0 +1,30 @@
+{
+  "prerequisites": [
+    {
+      "subject": "Data Structures",
+      "requiredFor": ["Algorithms", "Database Management"],
+      "foundationalGaps": ["Trees", "Graphs"],
+      "learningSequence": ["Arrays", "Linked Lists", "Trees", "Graphs", "Hash Tables"]
+    }
+  ],
+  "topicDependencies": [
+    {
+      "topic": "Graphs",
+      "dependsOn": ["Trees", "Arrays"],
+      "difficulty": "high"
+    },
+    {
+      "topic": "Memory Management",
+      "dependsOn": ["Processes", "CPU Scheduling"],
+      "difficulty": "medium"
+    }
+  ],
+  "recommendedOrder": [
+    "Data Structures - Arrays & Linked Lists",
+    "Data Structures - Trees",
+    "Data Structures - Graphs",
+    "Operating Systems - Processes",
+    "Database Management - SQL Basics"
+  ],
+  "insights": "Focus on Trees before Graphs to build foundational understanding. Strengthen Data Structures fundamentals before advanced OS concepts."
+}
